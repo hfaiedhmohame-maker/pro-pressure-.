@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 200">
+  <defs>
+    <style>
+      .text-main { font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 42px; fill: #ffffff; }
+      .text-sub { font-family: 'Outfit', sans-serif; font-weight: 400; font-size: 16px; fill: #00AEEF; }
+      .text-llc { font-family: 'Outfit', sans-serif; font-weight: 400; font-size: 16px; fill: #00AEEF; }
+      .drop-bg { fill: #00AEEF; }
+      .drop-outline { fill: none; stroke: #ffffff; stroke-width: 8; stroke-linecap: round; }
+      .gun-body { fill: #ffffff; }
+      .spray { fill: #00AEEF; }
+    </style>
+  </defs>
+
+  <!-- Water Drop Container -->
+  <g transform="translate(350, 20) scale(0.8)">
+    <!-- Main Drop Shape -->
+    <path class="drop-bg" d="M100,0 C100,0 200,100 200,150 C200,205.2 155.2,250 100,250 C44.8,250 0,205.2 0,150 C0,100 100,0 100,0 Z" />
+    
+    <!-- White Outline (Simulating the swoosh) -->
+    <path class="drop-outline" d="M100,240 C50,240 10,200 10,150 C10,110 60,40 80,20" />
+    
+    <!-- Pressure Gun Silhouette -->
+    <path class="gun-body" d="M70,180 L140,80 L160,95 L90,195 L80,210 L60,200 Z" /> 
+    <rect class="gun-body" x="135" y="75" width="20" height="30" rx="5" transform="rotate(-35 145 90)" />
+    
+    <!-- Spray Water -->
+    <path class="spray" d="M160,70 Q170,50 190,40" stroke="#00AEEF" stroke-width="5" fill="none" />
+    <path class="spray" d="M165,75 Q180,60 200,65" stroke="#00AEEF" stroke-width="5" fill="none" />
+    <path class="spray" d="M155,65 Q160,45 175,30" stroke="#00AEEF" stroke-width="5" fill="none" />
+  </g>
+
+  <!-- Text -->
+  <text x="10" y="100" class="text-main">PRO PRESSURE</text>
+  <text x="220" y="130" class="text-sub">Solutions</text>
+  <text x="280" y="150" class="text-llc">LLC</text>
+</svg>
